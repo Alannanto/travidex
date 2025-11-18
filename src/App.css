@@ -1,0 +1,20 @@
+.home-section {
+  height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* Dark overlay */
+.home-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+}
